@@ -3,7 +3,7 @@ Welcome to the BlueJ-Apps wiki!
 ## Student ID: {BC: 100156381  - BUCKS: 22045446}
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: {BSC (Hons) Games Development}
-A paragraph of your interests in computing and why you enrolled in your course
+I am interested in games development so I enrolled on a games development course.
 ## CO452 Lesson : {Fri 10:00 Andrew}
 1. [App21-01-Enrollments]()   
 2. [App21-02-Grades]()   
