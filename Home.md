@@ -2,7 +2,7 @@ Welcome to the BlueJ-Apps wiki!
 # Student Name: Max Goodwin
 ## Student ID: {100156381}
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: {Games Development}
+## Course: {BSC (Hons) Games Development}
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO452 Lesson : {Fri 10:00 Andrew}
 1. [App21-01-Enrollments]()   
