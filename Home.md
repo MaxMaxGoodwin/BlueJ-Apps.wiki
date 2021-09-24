@@ -1,6 +1,6 @@
 Welcome to the BlueJ-Apps wiki!
 # Student Name: Max Goodwin
-## Student ID: {100156381}
+## Student ID: {BC: 100156381  - BUCKS: 22045446}
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: {BSC (Hons) Games Development}
 A paragraph of your interests in computing and why you enrolled in your course
