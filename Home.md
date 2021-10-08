@@ -5,7 +5,7 @@ Welcome to the BlueJ-Apps wiki!
 ## Course: {BSC (Hons) Games Development}
 I am interested in games development so I enrolled on a games development course.
 ## CO452 Lesson : {Fri 10:00 Andrew}
-1. [App21-01-Enrollments]()   
+1. [App21-01-Enrollments](https://github.com/MaxMaxGoodwin/BlueJ-Apps/wiki/App21-01-Enrollments)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
