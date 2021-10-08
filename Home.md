@@ -10,4 +10,4 @@ I am interested in games development so I enrolled on a games development course
 3. [App21-03-Products](https://github.com/MaxMaxGoodwin/BlueJ-Apps/wiki/App21-03:-Product-Stock-Control)
 4. [App21-04-Stock](https://github.com/MaxMaxGoodwin/BlueJ-Apps/wiki/App21-04:-Stock-Application-(with-console-based-UI))
 5. [App21-05-Songs](https://github.com/MaxMaxGoodwin/BlueJ-Apps/wiki/App21-05-Songs-Time-Constrained)
-5. [App21-06-Zuul]()
+5. [App21-06-Zuul](https://github.com/MaxMaxGoodwin/BlueJ-Apps/wiki/App21-06:-Zuul-Game---Console-Application)
