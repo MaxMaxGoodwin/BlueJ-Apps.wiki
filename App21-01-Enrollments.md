@@ -36,7 +36,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 
 
-[Tests Stage 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt)
+[Tests Stage 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app211-enrollments/tests/App21-Tests01.txt)
 
 ## New Requirements
 1. A new class called Module
@@ -67,8 +67,8 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by links to the students own text files*        
 
-[Tests Stage 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt)
-[Tests Stage 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests02.txt)
+[Tests Stage 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app211-enrollments/tests/App21-Tests01.txt)
+[Tests Stage 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app211-enrollments/tests/App22-Tests02.txt)
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
