@@ -42,7 +42,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*To be replaced by the student*
 
 ![Class Diagram](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-02-ObjectBench-Test2.PNG)
 
@@ -80,8 +79,8 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1]()     
-[Link to the Terminal Window Tests Stage 2]()
+[Link to the Terminal Window Tests Stage 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/tests/App22-Tests01)     
+[Link to the Terminal Window Tests Stage 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/tests/App22-Tests02)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
@@ -91,8 +90,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Could be improved to add up total credit awarded.
+2. Could include marks required for a higher grade on each module / output boundaries for each grade.
+3. Could include an average/mean mark of all the modules.
+4. Code could be more efficient to allow automation  ?
+5. Could include an average mark achieved by all students on a specific module.
