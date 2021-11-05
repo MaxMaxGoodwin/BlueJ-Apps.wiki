@@ -53,11 +53,9 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ![Enrolled 4 Students](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-05-4Students.PNG)
 
-![Invalid (<100) Mark]
-(https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-06-InvalidMark.PNG)
+![Invalid (<100) Mark](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-06-InvalidMark.PNG)
 
-![Print Course Grade - Missing]
-(https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-07-PrintCourseGrade.PNG)
+![Print Course Grade - Missing](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-07-PrintCourseGrade.PNG)
 
 ## Testing Stage 1
 
