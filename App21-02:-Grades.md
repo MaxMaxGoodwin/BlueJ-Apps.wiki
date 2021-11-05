@@ -43,7 +43,20 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Design
 
-![Class Diagram](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-02-ObjectBench-Test2.PNG)
+[Class Diagram - Object Bench 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-01-ObjectBench-Test1.PNG)
+
+
+[Object Bench 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-02-ObjectBench-Test2.PNG)
+
+[Class Diagram](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-03-ClassCards.PNG)
+
+[Additional (5 Total) Module](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-04-AdditionalModule.png)
+
+[Enrolled 4 Students](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-05-4Students.PNG)
+
+[Invalid (<100) Mark](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-06-InvalidMark.PNG)
+
+[Print Course Grade - Missing](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-07-PrintCourseGrade.PNG)
 
 ## Testing Stage 1
 
@@ -97,5 +110,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. Could be improved to add up total credit awarded.
 2. Could include marks required for a higher grade on each module / output boundaries for each grade.
 3. No user interface.
-4. Code could be more efficient to allow automation  ?
+4. Code could be more efficient to allow automation  
 5. Could include an average mark achieved by all students on a specific module.
