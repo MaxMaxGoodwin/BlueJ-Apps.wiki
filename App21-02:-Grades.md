@@ -47,6 +47,8 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Testing Stage 1
 
+[Test File 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/tests/App22-Tests01)
+
 The following tests should be carried out first without any coding:-
 
 1. Create and print a student with your name
@@ -61,6 +63,8 @@ The following tests should be carried out first without any coding:-
 9. Print out the Transcript.
 
 ## Testing Stage 2
+
+[Test File 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/tests/App22-Tests02)
 You will see that the Student class cannot print out grades, module details or marks.  
 
 Code needs to be added to:-
