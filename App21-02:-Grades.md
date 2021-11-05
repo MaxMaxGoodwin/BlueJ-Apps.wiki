@@ -92,6 +92,6 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 1. Could be improved to add up total credit awarded.
 2. Could include marks required for a higher grade on each module / output boundaries for each grade.
-3. Could include an average/mean mark of all the modules.
+3. No user interface.
 4. Code could be more efficient to allow automation  ?
 5. Could include an average mark achieved by all students on a specific module.
