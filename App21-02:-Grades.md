@@ -43,18 +43,25 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Design
 
+[Object Bench 1]
 ![Object Bench 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-01-ObjectBench-Test1.PNG)
 
+[Object Bench 2]
 ![Object Bench 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-02-ObjectBench-Test2.PNG)
 
+[Class Diagram]
 ![Class Diagram](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-03-ClassCards.PNG)
 
+[Additional (5 Total) Module]
 ![Additional (5 Total) Module](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-04-AdditionalModule.png)
 
+[Enrolled 4 Students]
 ![Enrolled 4 Students](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-05-4Students.PNG)
 
+[Invalid (<100) Mark]
 ![Invalid (<100) Mark](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-06-InvalidMark.PNG)
 
+[Print Course Grade - Missing]
 ![Print Course Grade - Missing](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-07-PrintCourseGrade.PNG)
 
 ## Testing Stage 1
