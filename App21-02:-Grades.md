@@ -49,7 +49,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 [Object Bench 2]
 ![Object Bench 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-02-ObjectBench-Test2.PNG)
 
-[Class Diagram]
+[Class Diagram]      
 ![Class Diagram](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app212-grades/App22-03-ClassCards.PNG)
 
 [Additional (5 Total) Module]
