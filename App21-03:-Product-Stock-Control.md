@@ -49,7 +49,8 @@ Test your app by:-
 11. Print the details of the stock list
 
 *to be replaced by the student*
-![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
+[Testing Stage 1]
+![Product Tests](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app213-products/App21-3%20-%20Object%20Bench%20-%20Test1.PNG)
 
 *this image should be replaced by a screen shot taken by the student*
 ### Stage 2: Testing StockDemo
@@ -65,10 +66,11 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level
 
 <em>To be added by the student</em>
+[Testing Stage 2]
+!{Product Tests](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app213-products/App21%20-%203%20-%20Object%20Bench%20-%20Test2.PNG)
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app213-products/tests/App21-3%20-%20Test1)     
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app213-products/tests/App21%20-%203%20-%20Test2)     
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
