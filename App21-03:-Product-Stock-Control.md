@@ -68,6 +68,7 @@ Test stage 2 of your app by:-
 <em>To be added by the student</em>
 [Testing Stage 2]
 !{Product Tests](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app213-products/App21%20-%203%20-%20Object%20Bench%20-%20Test2.PNG)
+
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app213-products/tests/App21-3%20-%20Test1)     
 [A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app213-products/tests/App21%20-%203%20-%20Test2)     
 
