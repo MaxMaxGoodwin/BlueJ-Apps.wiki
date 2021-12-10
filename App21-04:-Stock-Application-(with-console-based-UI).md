@@ -90,7 +90,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Works | Buys chosen amount of chosen product ID |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Works | Sells chosen amount of chosen product ID |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | Works | Successfully searches for products based on a search phrease |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | Works | Asks for low stock threshold and lists products below chosen stock level |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | Works | Asks for minimum stock level and buys products below chosen stock level |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Works | Restocks products below chosen level to separate chosen level |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
