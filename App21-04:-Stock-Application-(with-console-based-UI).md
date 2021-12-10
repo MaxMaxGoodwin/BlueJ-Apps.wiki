@@ -61,9 +61,11 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app214-stock/Images/App214-UmlDiagram.PNG)
 
 ### UML: Class Diagram (10 marks)
+
+![UML: Class Diagram](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app214-stock/Images/App214-Image01-UmlDiagram.PNG)
 
 #### Visual Paradigm
 Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
@@ -95,8 +97,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1 to 6.txt](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app214-stock/Tests/App214-Test1)   
+[Tests 7 to 11.txt](https://github.com/MaxMaxGoodwin/BlueJ-Apps/blob/master/app214-stock/Tests/App214-Test2)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
