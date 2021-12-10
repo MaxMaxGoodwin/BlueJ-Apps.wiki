@@ -81,17 +81,17 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 01 | Print products | "print" | 10 Products printed | Works | Prints out 10 products correctly |
+| 02 | Quit App | "quit" | Application ends | Works | Ends the program |
+| 03 | Add Product | "add", new ID and name | Product added | Works | Adds a new product with ID + Name |
+| 04 | Add Product | "add", existing ID | Error Message | Doesn't work as intended | Should cast error but instead adds new product of same ID |
+| 05 | Remove Product | "remove", existing ID | Product Removed | Works | Removes a product via ID |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Works | Returns "Couldn't find product" |
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Works | Buys chosen amount of chosen product ID |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Works | Sells chosen amount of chosen product ID |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | Works | Successfully searches for products based on a search phrease |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | Works | Asks for low stock threshold and lists products below chosen stock level |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Works | Restocks products below chosen level to separate chosen level |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
