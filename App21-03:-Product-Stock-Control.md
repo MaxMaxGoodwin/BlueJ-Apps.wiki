@@ -78,8 +78,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
+1. An interface could be implemented to make it easier and quicker for the user.
+2. There is no automatic restock.
+3. A search function could be added to find products with a certain name or under a specific category of product.
 4. Feature/Improvement/Limitation
 5. Feature/Improvement/Limitation
