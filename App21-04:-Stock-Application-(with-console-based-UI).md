@@ -103,4 +103,4 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 2. Sometimes cluttered - interface could be streamlined/re-formatted so that it is more readable.
 3. Some errors/faults with the code could be resolved (Such as validating if an ID already exists when adding a new product, so there is no overlap).
 4. Certain products could be organised into groups so that if used for thousands of products the user can search for a particular type of product and get a shortened list.
-5. 
+5. It could be automated so that the program finds a random un-used ID for new products so that the user is not required to search for one.
